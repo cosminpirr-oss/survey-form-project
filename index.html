@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback Survey | Portofoliu</title>
+    <!-- Legătura către fișierul CSS extern -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="title">Customer Feedback Survey</h1>
+            <p id="description">Vă mulțumim că ne ajutați să devenim mai buni!</p>
+        </header>
+
+        <form id="survey-form">
+            <!-- Name -->
+            <div class="form-group">
+                <label id="name-label" for="name">Nume complet:</label>
+                <input type="text" id="name" name="name" placeholder="Ex: Ion Popescu" required>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label id="email-label" for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="nume@exemplu.com" required>
+            </div>
+
+            <!-- Age -->
+            <div class="form-group">
+                <label id="number-label" for="number">Vârstă (opțional):</label>
+                <input type="number" id="number" name="age" min="10" max="100" placeholder="Vârsta ta">
+            </div>
+
+            <!-- Dropdown -->
+            <div class="form-group">
+                <label for="dropdown">Ce serviciu ați utilizat?</label>
+                <select id="dropdown" name="service">
+                    <option disabled selected value>Selectează o opțiune</option>
+                    <option value="delivery">Livrare la domiciliu</option>
+                    <option value="in-store">Cumpărături în magazin</option>
+                    <option value="online">Suport Online</option>
+                </select>
+            </div>
+
+            <!-- Radio buttons -->
+            <div class="form-group">
+                <p>Cum evaluați serviciile noastre?</p>
+                <label class="inline-label"><input type="radio" name="rating" value="excellent"> Excelent</label>
+                <label class="inline-label"><input type="radio" name="rating" value="good"> Bun</label>
+                <label class="inline-label"><input type="radio" name="rating" value="poor"> Slab</label>
+            </div>
+
+            <!-- Checkboxes -->
+            <div class="form-group">
+                <p>Ce v-a plăcut cel mai mult? (Alegeți minim una)</p>
+                <label class="inline-label"><input type="checkbox" name="features" value="speed"> Viteza de livrare</label>
+                <label class="inline-label"><input type="checkbox" name="features" value="friendliness"> Amabilitatea personalului</label>
+                <label class="inline-label"><input type="checkbox" name="features" value="quality"> Calitatea produselor</label>
+            </div>
+
+            <!-- Comments -->
+            <div class="form-group">
+                <label for="comments">Alte comentarii sau sugestii:</label>
+                <textarea id="comments" name="comments" rows="4" placeholder="Scrie aici mesajul tău..."></textarea>
+            </div>
+
+            <!-- Submit -->
+            <button id="submit" type="submit">Trimite Feedback</button>
+        </form>
+    </div>
+</body>
+</html>
